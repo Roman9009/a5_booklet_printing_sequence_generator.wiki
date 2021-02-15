@@ -1,6 +1,6 @@
 # Custom page order sequence for booklet printing.
 ## The difficulties of printing documents as folded booklets.
-If you have ever tried to make a printed foldable A5 booklet using a pdf, word doc or other, it is often difficult to find a printing setting that will do the job for you. Often users have to customize the sequence of pages to get it properly printed after a few failed attempts. This program automates that data entry task and can be a great help for printing long documents.
+If you have ever tried to make a printed foldable A5 booklet using a pdf, word doc or other, it is often difficult to find a printing setting that will do the job for you. Often users have to customize the sequence of pages to get it properly printed after a few failed attempts. This program automates that data entry task and can be a great help for printing long documents. This program allows users to print a document smaller and use a 75% less paper. 
 
 ## The page order sequence generator.
 This is a small program used to help print multiple paged documents as foldable booklets.
